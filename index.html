@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transition</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            flex-direction: column;
+
+            /* Background Image */
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjMOgdgyAvb4zAVQRT9auLVDf8j0g9KtSkgl9sm8OuRQ&s=10");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        h2 {
+            color: white;
+            font-size: 30px;
+        }
+
+        .box {
+            width: 200px;
+            height: 200px;
+            background-color: skyblue;
+            text-align: center;
+            line-height: 100px;
+            transition: 1s;
+            box-shadow: 50%;
+
+            
+        }
+
+        .box:hover {
+            background-color: purple;
+            width: 500px;
+            height: 150px;
+            color: black;
+            line-height: 150px;
+            font-weight: bolder;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+
+    
+
+    <div class="box">Happy New Year 2027!!!!!
+        "Wish you all the Best"
+
+        
+    </div>
+
+</body>
+</html>
